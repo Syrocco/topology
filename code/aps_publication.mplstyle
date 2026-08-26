@@ -1,0 +1,51 @@
+
+# Font and text
+font.family        : serif
+font.sans-serif    : Computer Modern Roman
+font.size          : 18
+axes.labelsize     : 18
+axes.titlesize     : 18
+axes.labelpad      : 6
+axes.titlepad      : 9
+xtick.labelsize    : 18
+ytick.labelsize    : 18
+xtick.major.pad    : 4
+ytick.major.pad    : 4
+xtick.minor.pad    : 3
+ytick.minor.pad    : 3
+legend.fontsize    : 18
+figure.titlesize   : 18
+text.usetex        : True
+svg.fonttype       : none
+
+# Line and marker styles
+lines.linewidth    : 2
+lines.markersize   : 8
+lines.markeredgewidth : 0.8
+
+# Axes styling
+axes.linewidth     : 0.8
+axes.grid          : False
+axes.spines.right  : True
+axes.spines.top    : True
+xtick.direction    : in
+ytick.direction    : in
+xtick.major.size   : 4
+ytick.major.size   : 4
+xtick.major.width  : 0.8
+ytick.major.width  : 0.8
+
+# Legend styling
+legend.frameon     : False
+legend.loc         : best
+
+# Figure size (single column: ~3.375 in, double column: ~7 in)
+figure.figsize     : 3.375, 2.5
+
+# Savefig output
+savefig.dpi        : 360
+savefig.format     : pdf
+savefig.bbox       : tight
+savefig.pad_inches : 0.04
+savefig.transparent : True
+
