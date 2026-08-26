@@ -124,26 +124,29 @@ While band topology is usually associated with the deterministic dynamics of a s
 \section{Introduction}
 \label{sec:introduction}
 
-Topological band theory classifies global properties of eigenspaces that remain unchanged as long as the relevant spectral gaps and protecting symmetries are preserved. This robustness enables generic, nonperturbative predictions that remain valid in realistic, noisy systems. In quantum matter, Berry curvature and Chern numbers explain the quantized Hall response and, through the bulk--boundary correspondence, enforce special states at the edges of topological materials~\cite{berry1984quantal,simon1983holonomy,klitzing1980new,laughlin1981quantized,thouless1982quantized,niu1985quantized,hatsugai1993chern}. Their manifestations depend on the relevant spectral gap and protecting symmetries~\cite{haldane1988model,schnyder2008classification,ryu2010topological,chiu2016classification}. Although developed in quantum physics, topological band theory applies to any system with a gapped eigenspace. Accordingly, photonic, acoustic, electrical, and mechanical systems can display nontrivial topological properties, including protected waveguiding, robust edge transport, boundary and corner states, defect-insensitive propagation, and robust zero modes~\cite{haldane2008possible,wang2009observation,rechtsman2013photonic,prodan2009topological,mousavi2015elastic,wang2015oneway,susstrunk2015phononic,kane2014topological,paulose2015modes,nash2015gyroscopic,rocklin2016mechanical,serragarcia2018observation,ningyuan2015time,imhof2018topolectrical,ghatak2020observation}.
+Topological band theory classifies global properties of eigenspaces that remain unchanged as long as the relevant spectral gaps and protecting symmetries are preserved. This robustness enables generic, nonperturbative predictions that remain valid in realistic, noisy systems. In quantum matter, Berry curvature and Chern numbers explain the quantized Hall response and, through the bulk--boundary correspondence, enforce special states at the edges of topological materials~\cite{berry1984quantal,simon1983holonomy,klitzing1980new,laughlin1981quantized,thouless1982quantized,niu1985quantized,hatsugai1993chern}. Their manifestations depend on the relevant spectral gap and protecting symmetries~\cite{haldane1988model,schnyder2008classification,ryu2010topological,chiu2016classification}. Although developed in quantum physics, topological band theory can apply to any system with a gapped eigenspace. Accordingly, photonic, acoustic, electrical, and mechanical systems can display nontrivial topological properties, including protected waveguiding, robust edge transport, boundary and corner states, defect-insensitive propagation, and robust zero modes~\cite{haldane2008possible,wang2009observation,rechtsman2013photonic,prodan2009topological,mousavi2015elastic,wang2015oneway,susstrunk2015phononic,kane2014topological,paulose2015modes,nash2015gyroscopic,rocklin2016mechanical,serragarcia2018observation,ningyuan2015time,imhof2018topolectrical,ghatak2020observation}.
 
-Nonequilibrium classical systems are likewise good candidates for topological classification. Because detailed balance is broken~\cite{marconi2008fluctuation,seifert2012stochastic,gnesotto2018broken}, the evolution operator becomes a natural object of study. Its topological properties can govern pumping, transport, and localization in stochastic and dissipative systems~\cite{sinitsyn2009stochastic,murugan2017topologically,dasbiswas2018topological,tang2021topology}. This perspective is especially relevant to active matter, whose dynamics is driven by local energy consumption and has no equilibrium counterpart~\cite{marchetti2013hydrodynamics,bechinger2016active,cates2024active}. Because biological active materials are intrinsically noisy and heterogeneous~\cite{needleman2017active,gompper2020physics,aranson2022bacterial}, topology offers a robust framework for classifying their collective behavior. In such systems, topology generally refers either to real-space defects or to bands of collective modes~\cite{bowick2022symmetry,shankar2022topological,sone2026hermitian}.
+Nonequilibrium classical systems are likewise good candidates for topological classification. Because detailed balance is broken~\cite{marconi2008fluctuation,seifert2012stochastic,gnesotto2018broken}, the evolution operator becomes a natural object of study. Its topological properties can govern pumping, transport, and localization in stochastic and dissipative systems~\cite{sinitsyn2009stochastic,murugan2017topologically,dasbiswas2018topological,tang2021topology}. Active matter provides a natural setting for such investigations, since its dynamics is driven by local energy consumption~\cite{marchetti2013hydrodynamics,bechinger2016active,cates2024active}. Because biological active materials are intrinsically noisy and heterogeneous~\cite{needleman2017active,gompper2020physics,aranson2022bacterial}, topology offers a robust framework for classifying their collective behavior. In such active matter systems, topology generally refers either to real-space defects or to bands of collective modes~\cite{bowick2022symmetry,shankar2022topological,sone2026hermitian}.
 
-Real-space topological defects are already central to classical equilibrium systems, where they explain phase transitions in two-dimensional systems with continuous degrees of freedom, including the XY model and two-dimensional melting~\cite{halperin1978melting,nelson1979dislocation,kosterlitz1973ordering,chaikin1995principles}. Their principal application in active matter is to active nematics, in which continuously created and annihilated $\pm1/2$ disclinations can organize ordered states, generate active turbulence, and exhibit nonequilibrium dynamics such as defect self-propulsion~\cite{sanchez2012spontaneous,giomi2013defect,PhysRevLett.113.038302,shankar2019hydrodynamics,keber2014topology}. These defects can also control biological functions~\cite{saw2017topological,duclos2020topological,yashunsky2024topological}. Topological defects are important in many other active systems as well~\cite{radhakrishnan2026irreversibility,casagrande2026topologypulsatingactivematter,banerjee2025contraction,rouzaire2026dynamics,rouzaire2025nonreciprocal,PhysRevLett.127.088004,PhysRevLett.134.188301,10.3389/fphy.2022.976515,rana2024defect,bililign2022motile,PhysRevLett.127.268001}.
+Real-space topological defects are already central to classical equilibrium systems, where they underlie phase transitions in two-dimensional systems with continuous degrees of freedom, including the BKT transition of the XY model and some two-dimensional melting~\cite{halperin1978melting,nelson1979dislocation,kosterlitz1973ordering,chaikin1995principles}. Their principal application in active matter is to active nematics, in which continuously created and annihilated $\pm1/2$ disclinations can mediate collective ordering, generate active turbulence, and exhibit nonequilibrium dynamics such as defect self-propulsion~\cite{sanchez2012spontaneous,genkin2017topological,sokolov2019emergence,sokolov2025synthetic, giomi2013defect, PhysRevLett.113.038302,shankar2019hydrodynamics,keber2014topology}. These defects can also control biological functions~\cite{saw2017topological,duclos2020topological,yashunsky2024topological}. Topological defects are important in many other active systems as well~\cite{radhakrishnan2026irreversibility,casagrande2026topologypulsatingactivematter,banerjee2025contraction,rouzaire2026dynamics,rouzaire2025nonreciprocal,PhysRevLett.127.088004,PhysRevLett.134.188301,10.3389/fphy.2022.976515,rana2024defect,bililign2022motile,PhysRevLett.127.268001}.
 
 The second use of topology in active matter concerns the band topology of operators governing collective dynamics, often after linearization. Topological bands and their boundary modes can occur in circulating liquids, curved flocks, and periodic active flows~\cite{souslov2017topological,shankar2017topological,sone2019anomalous,shankar2022topological,scheibner2020nonhermitian,uchida2026designing,coulais2021topology,rvkr-7mr2,sone2020exceptional}. Here the invariant belongs to a dynamical or transport operator. Depending on the dynamics, this operator may define either a Hermitian band problem, with a real spectrum and orthogonal eigenspaces, or a non-Hermitian one, with complex eigenvalues and distinct left and right eigenvectors.
 
-Chiral active fluids provide a direct realization of such band topology. In some linearized chiral hydrodynamic models, intrinsic rotation gaps density--velocity bands through a Coriolis-like coupling, while odd viscosity regularizes the short-wavelength response. Together, they allow a well-defined Chern number and the corresponding bulk--boundary correspondence~\cite{souslov2019topological,banerjee2017odd,ganeshan2017odd,tauber2020anomalous,fujii2025gauge}. An analogous structure appears in rotating shallow-water dynamics, where the equatorial Kelvin and Yanai waves are topological~\cite{delplace2017topological,perrot2019topological,tauber2019bulk,tauber2020anomalous,venaille2021wave}. Odd viscosity is not necessary for topological states in chiral active matter. For instance, chiral random walkers, including models with chirality switching, can display topological states~\cite{wojcik2026chiral,osat2026topological,kuroda2026designing,edwards2026robusttopologicallyprotectededge}.
+Chiral active fluids provide a realization of such band topology. In \textit{some} linearized chiral hydrodynamic models, intrinsic rotation gaps density--velocity bands through a Coriolis-like coupling, while odd viscosity regularizes the short-wavelength response. Together, they allow a well-defined Chern number and the corresponding bulk--boundary correspondence~\cite{souslov2019topological,banerjee2017odd,ganeshan2017odd,tauber2020anomalous,fujii2025gauge}. An analogous structure appears in rotating shallow-water dynamics, where the equatorial Kelvin and Yanai waves are topological~\cite{delplace2017topological,perrot2019topological,tauber2019bulk,tauber2020anomalous,venaille2021wave}. Odd viscosity is not necessary for topological states in chiral active matter. For instance, chiral random walkers, including models with chirality switching, can display topological states~\cite{wojcik2026chiral,osat2026topological,kuroda2026designing,edwards2026robusttopologicallyprotectededge}.
 
-These topological boundary waves should not, however, be conflated with the steady edge currents commonly observed in chiral active matter~\cite{caprini2019active,yang2020robust,beppu2021edge,yashunsky2022chiral,li2024robust,caporusso2024phase,langford2025phase,petrini2026curvaturedrivenwallaccumulationchiral}. Although the two phenomena are often discussed together~\cite{yamauchi2020chirality} and may coexist~\cite{kuroda2026designing,edwards2026robusttopologicallyprotectededge,poggioli2023emergent}, they have distinct origins. Edge currents typically arise from a jump in torque density across an interface, possibly a wall~\cite{metzger2026equationstateedgeflow,Marconi2026hydrodynamics,maire2026kinetic2,reyes2026steady}. By contrast, a topological edge mode is a boundary-localized state enforced by a bulk invariant and need not carry a sustained material flux.
+These topological boundary waves should not, however, be conflated with the steady edge currents commonly observed in chiral active matter~\cite{caprini2019active,yang2020robust,beppu2021edge,yashunsky2022chiral,li2024robust,caporusso2024phase,langford2025phase,petrini2026curvaturedrivenwallaccumulationchiral}. Although the two phenomena are often discussed together~\cite{yamauchi2020chirality} and may coexist~\cite{kuroda2026designing,edwards2026robusttopologicallyprotectededge,poggioli2023emergent}, they have distinct origins. Edge currents typically arise from a jump in torque density across an interface, possibly a wall~\cite{metzger2026equationstateedgeflow, Marconi2026hydrodynamics,maire2026kinetic2,reyes2026steady}. By contrast, a topological edge mode is a boundary-localized state enforced by a bulk invariant and need not carry a sustained material flux.
 
-These examples attribute topology to the deterministic dynamics, with nonequilibrium chirality built directly into the time evolution operator. Active matter, however, displays strong nonequilibrium fluctuations, leaving open a new possibility: topology carried by the fluctuations themselves. To make this distinction concrete, consider a lattice and the lattice displacement field $\bm U(\bm k,t)$ in Fourier space. Its noisy time evolution, after linearization, is
+These examples attribute topology to the deterministic dynamics, with nonequilibrium chirality built directly into the time evolution operator. Active matter, however, displays strong nonequilibrium fluctuations---not constrained by a fluctuation-dissipation relation---leaving open a new possibility: \textit{topology carried by the fluctuations themselves}. To make this idea concrete, consider a lattice and the lattice displacement field $\bm U(\bm k,t)$ in Fourier space. Its noisy time evolution, after linearization, is
 \begin{equation}
 \dot{\bm U}(\bm k,t)=\mathcal L(\bm k)\bm U(\bm k,t)+\bm\xi(\bm k,t).
 \end{equation}
-Conventionally, topology is carried by the deterministic operator $\mathcal L$, while the noise $\bm\xi$ merely populates its modes. We instead ask whether nonequilibrium noise could encode topological correlations while $\mathcal L$ remained Chern-trivial. Such correlations would reside in the frequency-resolved  spectrum $\bm S(\bm k,\omega)$, defined below as the delta-normalized spectral coefficient of the displacement correlator.
-In this paper, we show that $\bm S$ can indeed acquire nontrivial Chern topology even when the underlying deterministic dynamics is Chern-trivial.
-
-In Sec.~\ref{sec:model}, we study reciprocal elastic lattices driven by local chiral Ornstein--Uhlenbeck forces, so that the mechanical stiffness and deterministic generator are Chern-trivial and all handedness enters through the random noise. We find that the displacement spectrum $\bm S(\bm k,\omega)$ develops bands with nonzero Chern numbers. Chiral random forcing, combined with elastic propagation along noncollinear bonds, generates a Haldane-like structure in the correlations. The Chern number is tunable through the drive handedness, persistence, and observation frequency (Sec.~\ref{sec:topology}); a single system can therefore have Chern-trivial fluctuations at frequency $\omega_1$ but Chern-nontrivial fluctuations at frequency $\omega_2$. We then establish the corresponding bulk--boundary relation for boundary-localized fluctuations (Sec.~\ref{sec:bulk-boundary}) and show that the construction extends to various lattices, including three-dimensional ones (Sec.~\ref{sec:discussion}).
+Conventionally, topology is assigned to the deterministic operator $\mathcal L$, while the noise $\bm\xi$ is regarded as merely exciting its modes. Here we instead treat the fluctuations themselves as a band structure. At fixed observation frequency $\omega$, these fluctuations are encoded by the displacement spectrum $\bm S(\bm k,\omega)$:
+\begin{equation}
+    \bm S(\bm k, \omega)\delta(\bm k + \bm k')\delta(\omega + \omega')=\langle \bm U(\bm k, \omega)\bm U^\dagger(\bm k', \omega') \rangle,
+\end{equation}
+the correlation matrix of the Fourier-space displacement $\bm U(\bm k,\omega)$. We ask whether the eigenvectors of $\bm S$ can acquire nontrivial Chern topology even when both the deterministic dynamics and the noise spectrum are individually Chern-trivial. In this article, we show that they can.
+\resultbox{Chern topology can reside in the fluctuation spectrum itself $\langle \bm U(\bm k, \omega)\bm U^\dagger(\bm k', \omega') \rangle$, even when neither the deterministic dynamics $\mathcal L(\bm k)$ nor the noise spectrum $\langle \bm \xi(\bm k, \omega)\bm \xi^\dagger(\bm k', \omega') \rangle$ is topological.}
+In Sec.~\ref{sec:model}, we study reciprocal elastic lattices driven by local chiral Ornstein--Uhlenbeck forces, so that the mechanical stiffness and deterministic generator are Chern-trivial and all handedness enters through the random noise. We find that the displacement spectrum $\bm S(\bm k,\omega)$ develops bands with nonzero Chern numbers because chiral random forcing, combined with elastic propagation along noncollinear bonds, generates a Haldane-like structure in the correlations. The Chern number is tunable through the drive handedness, persistence, and observation frequency (Sec.~\ref{sec:topology}). A given single system can therefore have Chern-trivial fluctuations when observed at frequency $\omega_1$ but Chern-nontrivial fluctuations at frequency $\omega_2$. We then establish the corresponding bulk--boundary relation for boundary-localized fluctuations (Sec.~\ref{sec:bulk-boundary}) and show that the construction extends to various lattices, including three-dimensional ones (Sec.~\ref{sec:discussion}).
 
 \section{Model}
 \label{sec:model}
@@ -160,7 +163,7 @@ We now introduce a specific lattice and stochastic dynamics. Section~\ref{sec:di
     \label{fig:system-overview}
 \end{figure}
 
-We consider a periodic two-dimensional honeycomb lattice whose primitive unit cells are indexed by $n$ and whose two sites per cell are indexed by $\alpha\in\{A,B\}$, as shown in Fig.~\ref{fig:system-overview}(a). Each site moves in the plane with displacement
+We consider a periodic two-dimensional honeycomb lattice whose primitive unit cells are indexed by $n$ and whose two sites per cell are indexed by $\alpha\in\{A, B\}$, as shown in Fig.~\ref{fig:system-overview}(a). Each site moves in the plane with displacement
 \begin{equation}
     \bm u_{n\alpha}(t)=
     \begin{pmatrix}
@@ -257,7 +260,7 @@ Fourier transforming Eq.~\eqref{eq:real_space_dynamics} gives
     \bm U(\bm k,\omega) = \bm G(\bm k,\omega)\bm F(\bm k,\omega), \qquad \bm G(\bm k,\omega) = \left[ \bm K(\bm k)-\mathrm i\gamma\omega\bm I_4 \right]^{-1},
     \label{eq:propagator}
 \end{equation}
-where $\bm G$ is the $4\times4$ propagator. The Bloch stiffness $\bm K(\bm k)$ is Hermitian and positive semidefinite because it derives from the elastic energy; it is positive definite when pinning removes all zero modes.
+where $\bm G$ is the $4\times4$ propagator. The Bloch stiffness $\bm K(\bm k)$ is Hermitian and positive semidefinite because it derives from the elastic energy. It is positive definite only when pinning removes all zero modes.
 
 The Fourier transform $\bm q(\omega)=\int_{-\infty}^{\infty}\bm q(\Delta t)e^{-\mathrm i\omega\Delta t}d\Delta t$ of the single-site force autocorrelation is diagonal in the circular basis
 \begin{equation}
@@ -276,7 +279,7 @@ where
 \begin{equation}
     q_0=\frac{q_++q_-}{2},\qquad\chi=\frac{q_+-q_-}{q_++q_-}=\frac{2\omega\Omega\tau^2}{1+\tau^2(\omega^2+\Omega^2)}.
 \end{equation}
-Here $q_0>0$ controls the driving intensity, while $\chi\in(-1,1)$ is the normalized circular-polarization imbalance of the force spectrum at observation frequency $\omega$. We henceforth call $\chi$ the \emph{spectral polarization}. Unlike the microscopic rotation rate $\Omega$, it is a bounded, frequency-dependent quantity determined by $\omega$, $\Omega$, and $\tau$. Because the two sublattices are forced independently, the full $4\times4$ chiral force  spectrum in the circular basis is
+Here $q_0>0$ controls the driving intensity, while $\chi\in[-1,1]$ is the normalized circular-polarization imbalance of the force spectrum at observation frequency $\omega$. We henceforth call $\chi$ the \emph{spectral polarization}. Unlike the microscopic rotation rate $\Omega$, it is a bounded, frequency-dependent quantity determined by $\omega$, $\Omega$, and $\tau$. Because the two sublattices are forced independently, the full $4\times4$ chiral force  spectrum in the circular basis is
 \begin{equation}
     \bm Q(\omega)=\bm I_{\mathrm{AB}}\otimes\bm q(\omega) =
     \begin{pmatrix}
@@ -288,10 +291,10 @@ Here $q_0>0$ controls the driving intensity, while $\chi\in(-1,1)$ is the normal
 
 Stationarity and lattice translation invariance then define $\bm Q$ as the coefficient of the frequency and momentum delta functions,
 \begin{equation}
-\left\langle \bm F(\bm k,\omega)\bm F^\dagger(\bm k',\omega')\right\rangle =2\pi N_{\rm c} \delta_{\bm k,\bm k'}\delta(\omega-\omega')\bm Q(\omega),
+\left\langle \bm F(\bm k,\omega)\bm F^\dagger(\bm k',\omega')\right\rangle =2\pi N_{\rm c} \delta_{\bm k,\bm k'}\delta(\omega-\omega')\bm Q(\omega).
 \label{eq:force_spectral_density}
 \end{equation}
-with $N_c$ the total number of primitive unit cells in the periodic sample. Using Eqs.~\eqref{eq:propagator} and \eqref{eq:force_spectral_density}, we similarly define the displacement  spectrum by
+Using Eqs.~\eqref{eq:propagator} and \eqref{eq:force_spectral_density}, we similarly define the displacement  spectrum by
 \begin{equation}
 \begin{gathered}
 \left\langle \bm U(\bm k,\omega)\bm U^\dagger(\bm k',\omega')\right\rangle =2\pi N_{\rm c} \delta_{\bm k,\bm k'}\delta(\omega-\omega')\bm S(\bm k,\omega),\\
@@ -326,7 +329,7 @@ At fixed observation frequency $\omega$, the four eigenvalues $s_n(\bm k,\omega)
 \begin{equation}
 \Gamma\longrightarrow K\longrightarrow M\longrightarrow\Gamma,
 \end{equation}
-as shown in Fig.~\ref{fig:bands}(e). Panels (a)--(d) show the four eigenvalues along this path for several spectral polarizations. At the threshold $\chi=\chi_K$, the eigenvalues $s_2$ and $s_3$ touch at $\bm k=K$ and separate again for $\chi>\chi_K$. We distinguish the direct gap
+as shown in Fig.~\ref{fig:bands}(e). Panels (a)--(d) show the four eigenvalues along this path for several spectral polarizations at fixed parameters. At the threshold $\chi=\chi_K\simeq 0.47$, the eigenvalues $s_2$ and $s_3$ touch at $\bm k=K$ and separate again for $\chi>\chi_K$. We distinguish the direct gap
 \begin{equation}
     \Delta_m^{\rm dir}(\omega)=\min_{\bm k}\left[s_{m+1}(\bm k,\omega)-s_m(\bm k,\omega)\right]
 \end{equation}
@@ -334,7 +337,7 @@ from the indirect gap
 \begin{equation}
     \Delta_m^{\rm ind}(\omega)=\min_{\bm k}s_{m+1}(\bm k,\omega)-\max_{\bm k}s_m(\bm k,\omega).
 \end{equation}
-A positive direct gap isolates the rank-$m$ bulk subspace at every wavevector. A positive indirect gap additionally provides a common fluctuation-intensity interval containing no bulk eigenvalue. At $\chi=\chi_K$, we find $\Delta_2^{\rm dir}=0$, while $\Delta_1^{\rm dir},\Delta_3^{\rm dir}>0$ at the frequency considered. A band crossing alone does not establish nontrivial topology, so a topological invariant is required.
+A positive direct gap isolates the rank-$m$ bulk subspace at every wavevector. A positive indirect gap additionally provides a common fluctuation-intensity interval containing no bulk eigenvalue. At $\chi=\chi_K$, we find $\Delta_2^{\rm dir}=0$, while $\Delta_1^{\rm dir},\Delta_3^{\rm dir}>0$ at the frequency considered. This eigenvalue crossing is reminiscent of typical band topology; however, it does not establish nontrivial topology, so a topological invariant is required.
 
 Whenever $\Delta_m^{\rm dir}>0$, the rank-$m$ subspace is isolated and carries the $m$th cumulative Chern number~\cite{PhysRevLett.51.51}
 \begin{equation}
@@ -379,7 +382,7 @@ and $\bm d_1=\bm0$, $\bm d_2=\bm a_1$, and $\bm d_3=\bm a_2$ are the associated 
 \end{equation}
 The Berry curvature associated with an isolated eigenspace of $\bm K$ is therefore odd under $\bm k\to-\bm k$, so its Brillouin-zone integral vanishes. The same elastic matrix determines the propagator $\bm G$, which is independent of the noise and is also Chern-trivial in this case. The force spectrum $\bm Q$ is Chern-trivial because it is independent of $\bm k$. The correlation matrix $\bm S=\bm G\bm Q\bm G^\dagger$ of Eq.~\eqref{eq:spectrum} is therefore the natural observable in which nonzero Chern numbers can arise.
 
-Without chirality, $\chi=0$. Since Eq.~\eqref{eq:full_force_covariance} then gives $\bm Q=q_0\bm I_4$, the correlation matrix is
+Without chirality, $\chi=0$. Since Eq.~\eqref{eq:full_force_covariance} gives $\bm Q=q_0\bm I_4$, the correlation matrix is
 \begin{equation}
 \bm S(\bm k,\omega)=q_0\bm G\bm G^\dagger=q_0\left[\bm K^2(\bm k)+(\gamma\omega)^2\bm I_4\right]^{-1}.
 \label{eq:nonchiral_S}
@@ -414,15 +417,15 @@ Collecting the $i=j$ terms in $\bm h_A=\left[\lambda_A^2+(\gamma\omega)^2\right]
 \bm t^A_{ij}=-\kappa^2\left(\frac{1}{2}+\mathrm i\nu_{ij}\frac{\sqrt3}{2}\chi\right)\hat{\bm n}_i\hat{\bm n}_j^{\T}.
 \label{eq:chiral_two_step}
 \end{equation}
-The $B$-sublattice block carries the opposite orientation. At $\chi=0$, the amplitudes are real and do not produce Chern topology, consistently with Eq.~\eqref{eq:nonchiral_S}. For $\chi\neq0$, their imaginary part changes sign when the two-bond sequence is reversed, so that $\bm t^A_{ji}=(\bm t^A_{ij})^\dagger$. Equation~\eqref{eq:chiral_two_step} therefore has the same structure as the Haldane Hamiltonian: a local term combined with orientation-dependent complex next-nearest-neighbor couplings and their Hermitian conjugates~\cite{haldane1988model,cayssol2013introduction}. This mechanism produces nonzero Chern numbers in $\bm S$. The Haldane-like coupling does not originate from a microscopic, orientation-dependent next-nearest-neighbor spring. Instead, it is generated effectively by combining the Chern-trivial propagator $\bm G$ and force spectrum $\bm Q$ in $\bm S=\bm G\bm Q\bm G^\dagger$.
+The $B$-sublattice block carries the opposite orientation. At $\chi=0$, the amplitudes are real and do not produce Chern topology, consistently with Eq.~\eqref{eq:nonchiral_S}. For $\chi\neq0$, their imaginary part changes sign when the two-bond sequence is reversed, so that $\bm t^A_{ji}=(\bm t^A_{ij})^\dagger$. Eq.~\eqref{eq:chiral_two_step} therefore has the same structure as the Haldane Hamiltonian: a local term combined with orientation-dependent complex next-nearest-neighbor couplings and their Hermitian conjugates~\cite{haldane1988model,cayssol2013introduction}. This mechanism produces nonzero Chern numbers in $\bm S$. The Haldane-like coupling does not originate from a microscopic, orientation-dependent next-nearest-neighbor spring. Instead, it is generated effectively by combining the Chern-trivial propagator $\bm G$ and force spectrum $\bm Q$ in $\bm S=\bm G\bm Q\bm G^\dagger$.
 
 \resultbox{Chiral forcing realizes the Haldane mechanism in the spectrum $\bm S=\bm G\bm Q\bm G^\dagger$, generating effective complex next-nearest-neighbor couplings although $\bm G$ and $\bm Q$ are individually Chern-trivial.}
 
-Having identified how chirality generates the effective complex couplings, we now examine the resulting topological transition quantitatively.
+Having identified how chirality generates a matrix with non-trivial topology, we now examine the resulting topological transition quantitatively.
 
 \subsection{Closing of the gap at \texorpdfstring{$K$}{K} and \texorpdfstring{$K'$}{K'}}
 
-We focus on the transition in Fig.~\ref{fig:bands}, where $s_2$ and $s_3$ cross and close the middle gap. The other two gaps are examined numerically in Sec.~\ref{sec:all-gap-numerics}.
+We focus on the transition in Fig.~\ref{fig:bands}, where $s_2$ and $s_3$ cross and close the middle gap. We examine the other two gaps numerically in Sec.~\ref{sec:all-gap-numerics}.
 
 Before addressing the topology of the transition, we first examine the gap closing at $K$. We label displacement patterns by their sublattice and circular polarization:
 \begin{equation}
@@ -507,7 +510,7 @@ The masses $m_K$ and $m_{K'}$ vanish at $\chi_K$ and $\chi_{K'}$, respectively, 
 \begin{equation}
 \Delta \mathcal C_2^{(\nu)}=+\frac12\operatorname{sgn}(J_\nu)\left[\operatorname{sgn}(m_\nu^{\rm after})-\operatorname{sgn}(m_\nu^{\rm before})\right],
 \end{equation}
-where $J_\nu$ is the local winding orientation. Since $J_K>0$ and $J_{K'}<0$, the mass inversion at $K$ for increasing positive spectral polarization gives $\Delta\mathcal C_2=+1$, while the corresponding inversion at $K'$ for negative spectral polarization gives $\Delta\mathcal C_2=-1$. Since the unpolarized system has $\mathcal C_2=0$, the reopened middle gap therefore has $\mathcal C_2=+1$ for $\chi>0$ and $\mathcal C_2=-1$ for $\chi<0$ immediately beyond the valley threshold $|\chi|>|D_A-D_B|/(D_A+D_B)$.
+where $J_\nu$ is the local winding orientation. Since $J_K>0$ and $J_{K'}<0$, the mass inversion at $K$ for increasing positive spectral polarization gives $\Delta\mathcal C_2=+1$, while the corresponding inversion at $K'$ for negative spectral polarization gives $\Delta\mathcal C_2=-1$. Since the unpolarized system has $\mathcal C_2=0$, the reopened middle gap therefore has $\mathcal C_2=+1$ for $\chi>0$ and $\mathcal C_2=-1$ for $\chi<0$ immediately beyond the valley threshold $|\chi|>|\chi_K|$.
 
 Equivalently, in the regime where no other gap closing occurs, these results can be summarized by
 \begin{equation}
@@ -542,7 +545,7 @@ This second closing permits the middle-gap invariant to change. The effective th
 \begin{equation}
     \mathcal C_2(\omega) =
     \begin{cases}
-        \operatorname{sgn}[\chi(\omega)], & \displaystyle\frac{|D_A-D_B|}{D_A+D_B}<|\chi(\omega)|<\chi_\Gamma(\omega), \\[7pt]
+        \operatorname{sgn}[\chi(\omega)], & \displaystyle|\chi_K|<|\chi(\omega)|<\chi_\Gamma(\omega), \\[7pt]
         0, & \text{otherwise}
     \end{cases}
 \end{equation}
@@ -577,11 +580,11 @@ Continuing the same sweep to $\Omega\to\infty$, where $\chi$ decreases back to z
 \mathcal C_2:\qquad 0\xrightarrow{K}+1\xrightarrow{\Gamma}0\xrightarrow{\Gamma}+1\xrightarrow{K}0.
 \end{equation}
 
-Figure~\ref{fig:curvature}(b)--(f) illustrates the first, increasing-$|\chi|$ half of this full sequence by showing the distribution of Berry flux over the Brillouin zone. We discretize the Brillouin zone on an $N_1\times N_2$ mesh aligned with the primitive reciprocal vectors, with increments
+Fig.~\ref{fig:curvature}(b)--(f) illustrates the first, increasing-$|\chi|$ half of this full sequence by showing the distribution of Berry flux over the Brillouin zone. We discretize the Brillouin zone on an $N_c=N_1\times N_2$ mesh aligned with the primitive reciprocal vectors, with increments
 \begin{equation}
 \hat{\bm 1}=\frac{\bm b_1}{N_1},\qquad \hat{\bm 2}=\frac{\bm b_2}{N_2}.
 \end{equation}
-At each mesh point, the two eigenvectors below the middle gap are collected into the frame
+At each mesh point, the two eigenvectors below the middle gap are collected into
 \begin{equation}
 \bm V(\bm k)=\begin{pmatrix}\bm v_1(\bm k)&\bm v_2(\bm k)\end{pmatrix}.
 \end{equation}
@@ -599,7 +602,7 @@ where $\mathcal F_2(\bm k)$ is the Berry-curvature density and $\Delta A_{\bm k}
 \begin{equation}
 \mathcal C_2=\frac{1}{2\pi}\sum_{\bm k\in \text{BZ}}\Phi(\bm k).
 \end{equation}
-This sum is the discrete counterpart of $\mathcal C_2=(2\pi)^{-1}\int_{\mathrm{BZ}}\mathcal F_2(\bm k)d^2k$. The Berry-flux maps in Figs.~\ref{fig:curvature} and \ref{fig:unpinned} use $N_1=N_2=81$. The numerical Chern-number audits underlying Figs.~\ref{fig:all-gap-chern}, \ref{fig:chern-jump-two}, \ref{fig:closed-island}, and \ref{fig:other-lattices} use square meshes of linear sizes $48$, $31$, $31$, and $49$, respectively. In every case, the invariant is computed on the full Brillouin zone, not along the displayed symmetry path; we assign it only when the direct gap is open. Each boundary example is additionally chosen with an open bulk indirect interval and, where two bulks meet, a nonempty common interval. Figure~\ref{fig:curvature}(b)--(f) shows where the Berry curvature is concentrated: when the middle gap has $\mathcal C_2=0$, its positive and negative contributions cancel, whereas for $\mathcal C_2=+1$ their total flux is $+2\pi$. At $\chi=0$, the combination of threefold lattice rotations with the reciprocal $\bm k\leftrightarrow-\bm k$ relation gives the observed sixfold pattern in $|\Phi|$; finite spectral polarization removes the latter relation while preserving threefold rotations.
+This sum is the discrete counterpart of $\mathcal C_2=(2\pi)^{-1}\int_{\mathrm{BZ}}\mathcal F_2(\bm k)d^2k$. The Berry-flux maps in Figs.~\ref{fig:curvature} and \ref{fig:unpinned} use $N_1=N_2=81$. Fig.~\ref{fig:curvature}(b)--(f) shows where the Berry curvature is concentrated: when the middle gap has $\mathcal C_2=0$, its positive and negative contributions cancel, whereas for $\mathcal C_2=+1$ their total flux is $+2\pi$. At $\chi=0$, the combination of threefold lattice rotations with the reciprocal $\bm k\leftrightarrow-\bm k$ relation gives the observed sixfold pattern in $|\Phi|$; finite spectral polarization removes the latter relation while preserving threefold rotations.
 
 An important consequence of Fig.~\ref{fig:curvature} is that
 \resultbox{The Chern number depends on the frequency of observation $\omega$ of the fluctuations.}
@@ -615,18 +618,15 @@ We therefore use the term \emph{frequency-resolved topological phase}: the same 
 \label{sec:all-gap-numerics}
 
 
-The middle-gap invariant is only one part of the correlation-band topology. Figure~\ref{fig:all-gap-chern} shows that the three gap invariants generally differ. In particular, the outer band pairs are degenerate at $\Gamma$ when $\chi=0$, so $\mathcal C_1$ and $\mathcal C_3$ are undefined precisely on the zero-polarization line even though the middle gap remains open and $\mathcal C_2=0$. An infinitesimal positive spectral polarization gaps these quadratic touchings and gives
+The middle-gap invariant is only one part of the correlation-band topology. Fig.~\ref{fig:all-gap-chern} shows that the three gap invariants generally differ. In particular, the outer band pairs are degenerate at $\Gamma$ when $\chi=0$, so $\mathcal C_1$ and $\mathcal C_3$ are undefined precisely on the zero-polarization line even though the middle gap remains open and $\mathcal C_2=0$. An infinitesimal positive spectral polarization gaps these quadratic touchings, as illustrated in Fig.~\ref{fig:bands}(a). Unlike a Dirac point, where the bands split linearly away from the degeneracy, the splitting here is quadratic in momentum~\cite{chong2008effective}, and $|\Delta \bm{\mathcal C}_m| = 2$ upon crossing. The resulting gaps carry
 \begin{equation}
-    (\mathcal C_1,\mathcal C_2,\mathcal C_3)=(+1,0,+1),
-    \qquad 0<\chi<\chi_K
+(\mathcal C_1,\mathcal C_2,\mathcal C_3)=(+1,0,+1), \qquad \chi = 0^+.
 \end{equation}
-at $\gamma\omega/\kappa=2$. Thus the phase that is ``trivial'' with respect to $\mathcal C_2$ is topological in both outer gaps.
-
-
+Thus the phase that is ``trivial'' with respect to $\mathcal C_2$ is topological in both outer gaps.
 
 \subsubsection{Uniform pinning and the unpinned limit}
 
-We next consider uniform pinning, $\mu_A=\mu_B=\mu$ ($\delta=0$), including the unpinned limit $\mu=0$. Although pinning no longer distinguishes the two sublattices, the honeycomb lattice remains non-Bravais, with two coupled sites per primitive unit cell. Accordingly, $\bm S$ remains a nontrivial $4\times4$ matrix. The nearest-neighbor central-force honeycomb also has an extensive floppy zero-stiffness band, so at $\mu=0$ we use $\bm G\bm Q\bm G^\dagger$ at $\omega\neq0$ as a finite-frequency transfer spectrum rather than a stationary displacement covariance; arbitrarily weak uniform pinning regularizes these modes.
+We next consider uniform pinning, $\mu_A=\mu_B=\mu$ ($\delta=0$), including the unpinned limit $\mu=0$. Although pinning no longer distinguishes the two sublattices, the honeycomb lattice remains non-Bravais, with two coupled sites per primitive unit cell. Accordingly, $\bm S$ remains a nontrivial $4\times4$ matrix. The nearest-neighbor central-force honeycomb also has an extensive floppy zero-stiffness band but arbitrarily weak uniform pinning regularizes these modes.
 
 \begin{figure}
     \centering
@@ -635,7 +635,7 @@ We next consider uniform pinning, $\mu_A=\mu_B=\mu$ ($\delta=0$), including the 
     \label{fig:unpinned}
 \end{figure}
 
-Figure~\ref{fig:unpinned}(a) displays two qualitative differences from asymmetric pinning. A middle-gap phase with $\mathcal C_2\neq0$ persists as $\Omega\to0^\pm$ and at arbitrarily small nonzero $\omega$. The $\mathcal C_2=0$ region is confined to intermediate spectral polarization and sufficiently large frequencies. This follows from
+Fig.~\ref{fig:unpinned}(a) displays two qualitative differences from asymmetric pinning. A middle-gap phase with $\mathcal C_2\neq0$ persists as $\Omega\to0^\pm$ and at arbitrarily small nonzero $\omega$. The $\mathcal C_2=0$ region is confined to intermediate spectral polarization and sufficiently large frequencies. This follows from
 \begin{equation}
 \chi_K(\omega)=\chi_{K'}(\omega)=0,\qquad \text{for}\qquad \mu_A=\mu_B,
 \end{equation}
@@ -657,19 +657,7 @@ This contrasts with asymmetric pinning, where $\mathcal C_2\xrightarrow{\omega\t
 \subsection{Bulk--boundary correspondence for correlation bands}
 \label{sec:boundary-meaning}
 
-The bulk--boundary correspondence~\cite{asboth2016short} relates the topology of two gapped bulk eigenspaces to states localized at their interface. Here the relevant eigenspaces are those of the correlation matrix $\bm S(\bm k,\omega)$ at fixed observation frequency. For the local forcing used here, $\bm Q^{-1}$ is onsite, while $\bm G^{-1}=\bm K-\mathrm i\gamma\omega\bm I$ has finite interaction range. Consequently,
-\begin{equation}
-    \bm S^{-1}=\bm G^{-\dagger}\bm Q^{-1}\bm G^{-1}
-\end{equation}
-is a local Hermitian operator for $|\chi|<1$. Let $N_{\rm b}$ denote the number of bulk bands. Eigenvalue inversion reverses their increasing order:
-\begin{equation}
- s_1\leq\cdots\leq s_{N_{\rm b}}
- \quad\Longrightarrow\quad
- \frac{1}{s_{N_{\rm b}}}\leq\cdots\leq\frac{1}{s_1}.
-\end{equation}
-The Chern number below the inverse gap corresponding to the $m$th gap of $\bm S$ is therefore the Chern number of the upper $N_{\rm b}-m$ bands, $\mathcal C_{>m}=-\mathcal C_m$, because the full bundle has zero total Chern number. Eigenvalue inversion also reverses the orientation of spectral flow, so these two minus signs cancel: expressed in the original intensity $s$, the net traversal is governed by $\Delta\mathcal C_m$ defined below. This locality argument requires $\bm Q^{-1}$ to remain spatially local and does not automatically extend to an arbitrary momentum-dependent force spectrum.
-
-For a homogeneous region $X\in\{\mathrm L,\mathrm R\}$, a global intensity interval exists when the indirect gap is positive, with
+The bulk--boundary correspondence~\cite{asboth2016short} relates the topology of two gapped bulk eigenspaces to states localized at their interface. Here the relevant eigenspaces are those of the correlation matrix $\bm S(\bm k,\omega)$ at fixed observation frequency. For a homogeneous region $X\in\{\mathrm L,\mathrm R\}$, a global intensity interval exists when the indirect gap is positive, with
 \begin{equation}
     I_m^X=\left(\max_{\bm k}s_m^X(\bm k), \min_{\bm k}s_{m+1}^X(\bm k)\right).
 \end{equation}
@@ -681,21 +669,20 @@ The meaning of $\Delta\mathcal C_m$ is easiest to see for a straight interface t
 
 \resultbox{A correlation boundary mode is a displacement-fluctuation pattern localized at an edge or interface; its topology does not by itself imply transport. In particular, $\partial s_\alpha/\partial k_\parallel$ is not a group velocity.}
 
-Since $\bm S$ has four bulk bands, $\mathcal C_1$, $\mathcal C_2$, and $\mathcal C_3$ separately constrain the lower, middle, and upper gaps. Boundary details may create additional localized branches in pairs, but these can return to the same bulk band and carry no net flow. Thus topology fixes the net connectivity across a given gap, not the total number of localized eigenvectors at each $k_\parallel$. Periodicity is a convenient way to visualize this connectivity; a closed interface samples the same boundary branch, as demonstrated below.
+Since $\bm S$ has four bulk bands, $\mathcal C_1$, $\mathcal C_2$, and $\mathcal C_3$ separately constrain the lower, middle, and upper gaps. Boundary details may create additional localized branches in pairs, but these can return to the same bulk band and carry no net flow. Thus, topology fixes the net connectivity across a given gap, not the total number of localized eigenvectors at each $k_\parallel$. 
 
-There are two natural ways to realize the interface. First, one may terminate the elastic lattice to form a physical boundary. In this case, $\Delta \mathcal C_m=\mathcal C_m$ relative to the Chern-trivial exterior. Second, one may keep the spring, pinning, and damping coefficients uniform while changing the local active-force parameters. For the straight wall below, only the sign of $\Omega$ changes; for the island, $D_a$ is also adjusted to keep $q_0$ spatially uniform. These changes enter the force spectrum $\bm Q$ and hence $\bm S=\bm G\bm Q\bm G^\dagger$, but not the deterministic propagator $\bm G$. We demonstrate both constructions below before closing the activity interface into a loop.
+There are two natural ways to realize the interface. First, one may terminate the elastic lattice to form a physical boundary. In this case, $\Delta \mathcal C_m=\mathcal C_m$ relative to the Chern-trivial exterior. Second, one may keep the spring, pinning, and damping coefficients uniform while changing the local active-force parameters. These changes enter the force spectrum $\bm Q$ and hence $\bm S=\bm G\bm Q\bm G^\dagger$, but not the deterministic propagator $\bm G$. We demonstrate both constructions below.
 
 
 \subsection{Bulk-boundary correspondence in a ribbon}
 
-We take the ribbon to be infinite and translationally invariant along one direction, so that the displacement patterns decompose into sectors labeled by $k_\parallel$, while the lattice terminates in the transverse direction, as illustrated in Fig.~\ref{fig:bulk-boundary}(a). The numerical ribbons use the edge-compensated termination specified in the caption of Fig.~\ref{fig:bulk-boundary}. At each $k_\parallel$, we define
+We consider a ribbon geometry, infinite and translationally invariant along one direction but terminated transversely, as illustrated in Fig.~\ref{fig:bulk-boundary}(a). The displacement patterns therefore decompose into sectors labeled by $k_\parallel$. At each $k_\parallel$, we define
 \begin{equation}
 \bm G_{\rm rib}(k_\parallel,\omega) = \left[\bm K_{\rm rib}(k_\parallel)-\mathrm i\gamma\omega\bm I\right]^{-1},
 \qquad \bm S_{\rm rib} =\bm G_{\rm rib}\bm Q_{\rm rib}\bm G_{\rm rib}^{\dagger}.
 \end{equation}
 Unlike in the fully periodic bulk, translational invariance is lost in the transverse direction, so there is no transverse wavevector $k_\perp$ for the ribbon. The transverse unit-cell rows must therefore be retained explicitly in real space. Since each unit cell contains two sublattice sites, $A$ and $B$, with two Cartesian displacement components per site, each transverse row contributes four degrees of freedom. Consequently, for a ribbon containing $N_y$ unit-cell rows in the transverse direction, $\bm K_{\rm rib}$, $\bm G_{\rm rib}$, $\bm Q_{\rm rib}$, and $\bm S_{\rm rib}$ are $4N_y\times4N_y$ matrices at fixed $k_\parallel$, rather than the $4\times4$ matrices of the fully periodic bulk.
 
-The matrix $\bm S_{\rm rib}$ can then be diagonalized independently at each $k_\parallel$ to obtain the eigenvalues $s_\alpha(k_\parallel)$ and corresponding normalized eigenvectors $\bm v_\alpha(k_\parallel)$, with $\alpha=1,2,\dots,4N_y$. Each eigenvector has $4N_y$ components: for each of the $N_y$ transverse unit-cell rows, there are two sublattice components, $\beta\in\{A,B\}$, and two Cartesian components, $p\in\{x,y\}$. Projection over all $k_\perp$ produces dense bulk continua at each $k_\parallel$, separated by three gaps.
 
 \begin{figure}[!t]
     \centering
@@ -703,6 +690,9 @@ The matrix $\bm S_{\rm rib}$ can then be diagonalized independently at each $k_\
     \caption{\textbf{Gap-resolved bulk--boundary correspondence at an edge-compensated termination.} \textbf{a)} Honeycomb ribbon. At each transverse edge, crossing-bond couplings are removed while their bulk diagonal stiffness contributions are retained, suppressing termination-induced floppy modes. \textbf{b--d)} Dimensionless ribbon eigenvalues $\kappa^2s/q_0$ for spectral polarizations $\chi=0.10$, $0.30$, and $0.75$, respectively. The corresponding Chern numbers are written above the panels. Gray regions are the projected bands of the infinite periodic bulk, obtained by varying $k_\perp$ at fixed $k_\parallel$. Solid orange and blue lines are protected top- and bottom-edge branches in gaps with $\mathcal C_i\neq0$; white lines with matching colored outlines are unprotected edge segments in gaps with $\mathcal C_i=0$. Lines stop when an edge state enters a projected bulk band. \textbf{e)} Row-resolved participation $p(d)$ of the three eigenvectors marked in \textbf{c)}. \textbf{f)} Localization length on approaching the $K$ and $\Gamma$ transitions, with $\Delta\chi_K=|\chi-\chi_K|$ and $\Delta\chi_\Gamma=|\chi-\chi_\Gamma|$. In all numerical panels, $\kappa/\delta=\kappa/\mu=2$, the ribbon contains $N_y=32$ transverse unit-cell rows, $\kappa\tau/\gamma=10$, and $\gamma\omega/\kappa=2$.}
     \label{fig:bulk-boundary}
 \end{figure}
+
+
+The matrix $\bm S_{\rm rib}$ can then be diagonalized independently at each $k_\parallel$ to obtain the eigenvalues $s_\alpha(k_\parallel)$ and corresponding normalized eigenvectors $\bm v_\alpha(k_\parallel)$, with $\alpha=1,2,\dots,4N_y$. Each eigenvector has $4N_y$ components: for each of the $N_y$ transverse unit-cell rows, there are two sublattice components, $\beta\in\{A,B\}$, and two Cartesian components, $p\in\{x,y\}$. Projection over all $k_\perp$ produces dense bulk continua at each $k_\parallel$, separated by three gaps.
 
 The spatial distribution of an eigenvector $\alpha$ across the ribbon can therefore be characterized by its row-resolved intensity
 \begin{equation}
@@ -714,7 +704,7 @@ where $d$ labels the transverse unit-cell row. Because the eigenvectors are norm
 \end{equation}
 so that $p_\alpha(d,k_\parallel;\omega)$ measures the relative participation of eigenvector $\alpha$ in transverse row $d$, at given $k_\parallel$ and $\omega$.
 
-Figure~\ref{fig:bulk-boundary}(b)--(d) shows the eigenvalues of $\bm S_{\rm rib}$ as functions of $k_\parallel$ for several parameter values. The gray regions represent the bulk eigenvalues of the $4\times4$ problem, projected from $s(\bm k)$ to $s(k_\parallel)$, while the boundary-localized modes are computed from the ribbon eigenvalue problem at finite $N_y$. To identify these eigenvectors, we compute their total intensity within the three unit-cell rows closest to each transverse boundary. Denoting these weights by
+Fig.~\ref{fig:bulk-boundary}(b)--(d) shows the eigenvalues of $\bm S_{\rm rib}$ as functions of $k_\parallel$ for several parameter values. The gray regions represent the bulk eigenvalues of the $4\times4$ problem, projected from $s(\bm k)$ to $s(k_\parallel)$, while the boundary-localized modes are computed from the ribbon eigenvalue problem at finite $N_y$. To identify these eigenvectors, we compute their total intensity within the three unit-cell rows closest to each transverse boundary. Denoting these weights by
 \begin{equation}
 w_{\rm top}^{(\alpha)}(k_\parallel)=\sum_{d\in\text{top three rows}}p_\alpha(d,k_\parallel), \qquad
 w_{\rm bottom}^{(\alpha)}(k_\parallel)=\sum_{d\in\text{bottom three rows}}p_\alpha(d,k_\parallel),
@@ -732,7 +722,7 @@ As expected from bulk--boundary correspondence, the edge states are exponentiall
 
 \subsection{Activity wall in a mechanically uniform strip}
 
-A boundary need not be mechanical. For instance, imposing $\Omega\tau=-100$ on one half of the ribbon and $\Omega\tau=+100$ on the other creates an activity-induced interface, as shown in Fig.~\ref{fig:chern-jump-two}(a). Figure~\ref{fig:chern-jump-two}(b)--(d) shows the corresponding spectra at different observation frequencies $\omega$, with $\chi(\omega)$ and $q_0(\omega)$ determined by the same fixed $D_a$, $\Omega$, and $\tau$. To expose changes in eigenvectors and gaps rather than the overall spectral intensity, each panel shows $\kappa^2s/q_0(\omega)$. The panels are therefore frequency slices of a single steady state.
+A boundary need not be mechanical. For instance, imposing $\Omega\tau=-100$ on one half of the ribbon and $\Omega\tau=+100$ on the other creates an activity-induced interface, as shown in Fig.~\ref{fig:chern-jump-two}(a). Fig.~\ref{fig:chern-jump-two}(b)--(d) shows the corresponding spectra at different observation frequencies $\omega$, with $\chi(\omega)$ and $q_0(\omega)$ determined by the same fixed $D_a$, $\Omega$, and $\tau$. The panels are therefore frequency slices of a single steady state.
 
 We denote the three cumulative gap invariants by $\boldsymbol{\mathcal C}=(\mathcal C_1,\mathcal C_2,\mathcal C_3)$; absolute values of such vectors below are understood componentwise. In Fig.~\ref{fig:chern-jump-two}(b),
 
@@ -778,7 +768,7 @@ Finally, we break translational symmetry completely by considering a periodic sy
         \chi_{\rm sea}=-0.70, & |\bm r|>R,
     \end{cases}
 \end{equation}
-where $R$ is the island radius, as illustrated in Fig.~\ref{fig:closed-island}(a). At the frequency considered, the island and surrounding sea have $\mathcal C_2=0$ and $\mathcal C_2=-1$, respectively. The two homogeneous systems share the open middle gap shown in Fig.~\ref{fig:closed-island}(b). Their circular interface therefore has a mismatch $|\Delta\mathcal C_2|=1$ and supports the in-gap boundary modes shown in Fig.~\ref{fig:closed-island}(c). Figure~\ref{fig:closed-island}(d) confirms their localization. Its left half shows the maximum-normalized participation $\widetilde p_i$ at unit cell $\bm i$, while its right half shows the local spectral power $w_i^{\rm gap}$ carried by the same modes:
+where $R$ is the island radius, as illustrated in Fig.~\ref{fig:closed-island}(a). For this problem, no simplification can be done and the matrix $\bm S$ to be diagonalized has size $4N_xN_y\times 4 N_x N_y$. At the frequency considered, the island and surrounding sea have $\mathcal C_2=0$ and $\mathcal C_2=-1$, respectively. The two homogeneous systems share the open middle gap shown in Fig.~\ref{fig:closed-island}(b). Their circular interface therefore has a mismatch $|\Delta\mathcal C_2|=1$ and supports the in-gap boundary modes shown in Fig.~\ref{fig:closed-island}(c). Fig.~\ref{fig:closed-island}(d) confirms their localization. Its left half shows the maximum-normalized participation $\widetilde p_i$ at unit cell $\bm i$, while its right half shows the local spectral power $w_i^{\rm gap}$ carried by the same modes:
 \begin{equation}
 \begin{gathered}
     p_i=\sum_{\alpha \in {\rm gap}} \sum_{\beta\in\{A,B\}}\sum_{p\in\{x,y\}} \left|\mathv_{\alpha,i\beta p}\right|^2,
@@ -800,7 +790,7 @@ We have shown that nonzero Chern numbers can reside in a frequency-resolved corr
 
 The calculation above identifies a route to fluctuation topology that is not specific to the honeycomb lattice: a Haldane-like mechanism for $\bm S$, with a complex effective next-nearest-neighbor coupling produced by combining reciprocal elastic couplings and chiral noise correlations. Several such effective couplings can connect a sequence of sites before returning to the starting site. The phase accumulated along this closed sequence can produce nonzero Berry curvature.
 
-Equations~\eqref{eq:before_chiral} and \eqref{eq:chiral_two_step} show how this occurs. In the product $\bm P_i\bm M_\chi\bm P_j$, the chirality-dependent coefficient is $-\mathrm i\chi\hat{\bm n}_i^{\T}\bm\varepsilon\hat{\bm n}_j=-\mathrm i\chi(\hat{\bm n}_i\times\hat{\bm n}_j)_z$. Here, the sign of $\chi$ selects the handedness, while the cross product distinguishes the ordering of the two bond directions. The contribution vanishes for collinear bonds and changes sign when $i$ and $j$ are exchanged.
+Eqs.~\eqref{eq:before_chiral} and \eqref{eq:chiral_two_step} show how this occurs. In the product $\bm P_i\bm M_\chi\bm P_j$, the chirality-dependent coefficient is $-\mathrm i\chi\hat{\bm n}_i^{\T}\bm\varepsilon\hat{\bm n}_j=-\mathrm i\chi(\hat{\bm n}_i\times\hat{\bm n}_j)_z$. Here, the sign of $\chi$ selects the handedness, while the cross product distinguishes the ordering of the two bond directions. The contribution vanishes for collinear bonds and changes sign when $i$ and $j$ are exchanged.
 
 Another lattice containing noncollinear bond directions can realize the same mechanism if its geometry converts this handedness into direction-dependent complex terms in $\bm S$. The correlation spectrum must also contain an open gap. These conditions are necessary but not sufficient for a nonzero Chern number because other lattice symmetries may still force the Berry curvature to cancel.
 
@@ -814,7 +804,7 @@ Another lattice containing noncollinear bond directions can realize the same mec
 \subsection{Other lattices and the role of pinning}
 \label{sec:discussion-lattices}
 
-Figure~\ref{fig:other-lattices} applies the same chiral forcing to four reciprocal lattices with edge-compensated top and bottom terminations. Figure~\ref{fig:other-lattices}(a) shows an unpinned triangular lattice with one site per unit cell and two correlation bands. Its gap is Chern-trivial, $\boldsymbol{\mathcal C}=(0)$. Chiral forcing produces complex correlations in this case, but the symmetries of this central-force model prevent a nonzero Chern number. Figure~\ref{fig:other-lattices}(b)--(d) shows several non-honeycomb lattices with Chern-nontrivial fluctuations.
+Fig.~\ref{fig:other-lattices} applies the same chiral forcing to four reciprocal lattices with edge-compensated top and bottom terminations. Fig.~\ref{fig:other-lattices}(a) shows an unpinned triangular lattice with one site per unit cell and two correlation bands. Its gap is Chern-trivial, $\boldsymbol{\mathcal C}=(0)$. Chiral forcing produces complex correlations in this case, but the symmetries of this central-force model prevent a nonzero Chern number. Fig.~\ref{fig:other-lattices}(b)--(d) shows several non-honeycomb lattices with Chern-nontrivial fluctuations.
 
 
 
@@ -826,7 +816,7 @@ Pinning is not necessary for topology. Uniform pinning nevertheless regularizes 
 
 For the reciprocal propagator and local stochastic forcing considered here, chirality in the forcing is necessary. When $\chi=0$, $\bm Q=q_0\bm I$, and Eq.~\eqref{eq:nonchiral_S} makes $\bm S$ a scalar function of the reciprocal stiffness matrix $\bm K$. The correlation matrix then satisfies $\bm S(-\bm k,\omega)=\bm S^*(\bm k,\omega)$, which makes the Berry curvature odd in momentum and forces the Chern number of every isolated subspace to vanish.
 
-The particular chiral Ornstein--Uhlenbeck process used here is not necessary in a more general system. A nonreciprocal bath, sublattice-dependent circular forcing, or a complex momentum-dependent spectrum $\bm Q(\bm k,\omega)$ may also generate topology. For the last possibility, the bulk--boundary argument above additionally requires $\bm Q^{-1}$ to remain spatially local. Conversely, chirality may enter the propagator $\bm G$ through gyroscopic couplings, odd elasticity, or other nonreciprocal elements~\cite{nash2015gyroscopic,souslov2017topological,scheibner2020odd,fossati2024odd}. Achiral forcing can then reveal topology already encoded by the propagator, and $\bm S$ may display the same nontrivial topology as in the present model, although it would also be present in the deterministic dynamics.
+The particular chiral Ornstein--Uhlenbeck process used here is not necessary in a more general system. A nonreciprocal bath, sublattice-dependent circular forcing, or a complex momentum-dependent spectrum $\bm Q(\bm k,\omega)$ may also generate topology. For the last possibility, the bulk--boundary argument above additionally requires $\bm Q^{-1}$ to remain spatially local. Conversely, chirality may enter the propagator $\bm G$ through gyroscopic couplings, odd elasticity, or other nonreciprocal elements~\cite{nash2015gyroscopic,souslov2017topological,scheibner2020odd,fossati2024odd}. Achiral forcing can then reveal topology already encoded by the propagator, and $\bm S$ may display the same nontrivial topology as in the present model, although it would also be exist in the deterministic dynamics.
 
 \subsection{Correlation edge modes are not automatically propagating modes}
 \label{sec:discussion-propagation}
@@ -857,7 +847,7 @@ Consider $\bm\Omega=\Omega\hat{\bm z}$ and a stack of two-dimensional lattices c
 
 \section{Conclusion}
 
-We have shown that reciprocal, Chern-trivial elastic dynamics driven by local chiral fluctuations can produce displacement spectrum with nonzero Chern numbers. The topology arises from orientation-dependent complex correlations generated jointly by elastic propagation and polarized forcing, and is tunable through the drive polarization and observation frequency. Chern mismatches yield boundary-localized spectral flow in the fluctuation-intensity spectrum without implying unidirectional mechanical transport.
+We have shown that reciprocal, Chern-trivial elastic dynamics driven by local chiral fluctuations can produce a displacement spectrum with nonzero Chern numbers. The topology arises from orientation-dependent complex correlations generated jointly by elastic propagation and polarized forcing, and is tunable through the drive polarization and observation frequency. Chern mismatches yield boundary-localized spectral flow in the fluctuation-intensity spectrum without implying unidirectional mechanical transport.
 
 \section*{Acknowledgments}
 
@@ -869,7 +859,7 @@ This research received no external funding.
 
 \section*{Data and code availability}
 
-No external datasets were used. The source code used to generate the figures is provided as ancillary material with this submission.
+The source code used to generate the figures is available at \href{https://github.com/Syrocco/topology}{github.com/Syrocco/topology}.
 
 
 \appendix
